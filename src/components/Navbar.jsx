@@ -48,12 +48,12 @@ export default function Navbar() {
             </a>
           ))}
           <a href="#reserve" className="btn btn-primary nav-cta-mobile" onClick={go('reserve')}>
-            <CalendarDays size={16} /> Book a Table
+            <CalendarDays size={16} /> Book a jam night
           </a>
         </nav>
 
         <a href="#reserve" className="btn btn-primary nav-cta" onClick={go('reserve')}>
-          <CalendarDays size={16} /> Book a Table
+          <CalendarDays size={16} /> Book a jam night
         </a>
 
         <button className="nav-toggle" onClick={() => setOpen(!open)} aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open}>

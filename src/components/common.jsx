@@ -1,10 +1,10 @@
 import {
-  Briefcase, CakeSlice, ChefHat, Circle, Clock, Coffee, Gift, Heart, PartyPopper,
+  Briefcase, CakeSlice, ChefHat, Circle, Clock, Coffee, Gift, Heart, Music, PartyPopper,
   Soup, Star, StarHalf, Sun, Users, Utensils, UtensilsCrossed,
 } from 'lucide-react'
 
 // Icons referenced by name from data.js — add new ones here
-const ICONS = { Briefcase, CakeSlice, ChefHat, Clock, Coffee, Gift, Heart, PartyPopper, Soup, Sun, Users, Utensils, UtensilsCrossed }
+const ICONS = { Briefcase, CakeSlice, ChefHat, Clock, Coffee, Gift, Heart, Music, PartyPopper, Soup, Sun, Users, Utensils, UtensilsCrossed }
 
 export function Icon({ name, ...props }) {
   const Cmp = ICONS[name] || Circle

@@ -2,6 +2,8 @@ import { useEffect, useState } from 'react'
 import { ArrowUp } from 'lucide-react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import OnThisWeek from './components/OnThisWeek'
+import HowItRuns from './components/HowItRuns'
 import Specialities from './components/Specialities'
 import SignatureDishes from './components/SignatureDishes'
 import MenuSection from './components/MenuSection'
@@ -10,13 +12,17 @@ import About from './components/About'
 import Gallery from './components/Gallery'
 import Reviews from './components/Reviews'
 import Events from './components/Events'
+import Videos from './components/Videos'
+import Guests from './components/Guests'
 import Location from './components/Location'
 import Footer from './components/Footer'
 import { WhatsAppIcon } from './components/common'
-import { whatsappLink } from './data'
+import { whatsappLink, WEEK_FILTERS } from './data'
 
 export default function App() {
   const [showTop, setShowTop] = useState(false)
+  const [weekFilter, setWeekFilter] = useState(WEEK_FILTERS[0])
+  const [selectedDay, setSelectedDay] = useState(0)
 
   useEffect(() => {
     const onScroll = () => setShowTop(window.scrollY > 700)
@@ -41,15 +47,29 @@ export default function App() {
     <>
       <Navbar />
       <main>
-        <Hero />
+        <Hero
+          weekFilter={weekFilter}
+          setWeekFilter={setWeekFilter}
+          selectedDay={selectedDay}
+          setSelectedDay={setSelectedDay}
+        />
+        <OnThisWeek
+          filter={weekFilter}
+          setFilter={setWeekFilter}
+          selectedDay={selectedDay}
+          setSelectedDay={setSelectedDay}
+        />
+        <HowItRuns />
         <Specialities />
         <SignatureDishes />
         <MenuSection />
         <Offers />
         <About />
-        <Gallery />
-        <Reviews />
         <Events />
+        <Videos />
+        <Guests />
+        <Reviews />
+        <Gallery />
         <Location />
       </main>
       <Footer />
