@@ -36,7 +36,7 @@ export const NAV_LINKS = [
 ]
 
 export const IMAGES = {
-  hero: '/hero-veg.jpg',
+  hero: img('1559561724-732dbca7be1e', 1200),
   interior: img('1554118811-1e0d58224f24', 1200),
   events: img('1530103862676-de8c9debad1d', 1200),
 }
@@ -47,18 +47,18 @@ export const HERO_SCREENING = {
   embedUrl: '', // optional YouTube embed URL
   scenes: [
     {
-      src: '/hero-veg.jpg',
-      alt: 'Pure vegetarian spread with ghee roast masala dosa, veg dum biryani, paneer tikka, flatbread and iced coffee',
+      src: img('1559561724-732dbca7be1e', 1200),
+      alt: 'Traditional Indian vegetarian thali with biryani, paneer curry, dal, raita, rotis and gulab jamun',
       caption: 'Pure Veg Feast · Freshly Prepared',
     },
     {
-      src: img('1517248135467-4c7edcad34c4', 1400),
-      alt: 'Warm evening dining and live jam atmosphere at The Ragam Cafe',
-      caption: 'Live Acoustic Jam Evenings',
+      src: img('1668236543090-82eba5ee5976', 1200),
+      alt: 'Crisp golden ghee roast masala dosa served with sambar, chutneys and kesari',
+      caption: 'South Indian Classics',
     },
     {
-      src: img('1554118811-1e0d58224f24', 1400),
-      alt: 'Cozy seating and coffee bar inside The Ragam Cafe Sahakara Nagar',
+      src: img('1599487488170-d11ec9c172f0', 1200),
+      alt: 'Char-grilled paneer tikka skewers at The Ragam Cafe Sahakara Nagar',
       caption: 'The Ragam Cafe · Sahakara Nagar',
     },
   ],
